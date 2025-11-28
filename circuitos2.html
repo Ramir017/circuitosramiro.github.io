@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Componentes Electrónicos</title>
+
+<!-- Fuente -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: "Montserrat", sans-serif;
+        background: linear-gradient(180deg, #6be6dc, #61b1d9);
+        color: #fff;
+        text-align: center;
+    }
+
+    .container {
+        padding: 20px;
+        max-width: 500px;
+        margin: auto;
+    }
+
+    h1 {
+        font-size: 28px;
+        font-weight: 700;
+        margin-bottom: 10px;
+    }
+
+    h2 {
+        font-size: 20px;
+        margin-top: 0;
+        color: #111;
+    }
+
+    /* Tarjetas */
+    .card {
+        background: #f6f7fb;
+        color: #222;
+        border-radius: 18px;
+        padding: 20px;
+        box-shadow: 0 10px 30px rgba(20,20,50,0.15);
+        margin-top: 25px;
+        display: none;
+    }
+
+    /* Botones con brillo estilo imagen */
+    .btn {
+        width: 90%;
+        padding: 15px;
+        margin: 12px auto;
+        border: none;
+        border-radius: 18px;
+        font-size: 18px;
+        font-weight: 600;
+        background: #2e2e2e;
+        color: white;
+        cursor: pointer;
+        box-shadow: 0 0 20px rgba(255,255,255,0.4);
+        transition: 0.2s;
+        display: block;
+    }
+
+    .btn:hover {
+        transform: scale(1.03);
+        box-shadow: 0 0 35px rgba(255,255,255,0.7);
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Componentes Electrónicos</h1>
+
+    <p style="opacity:0.9;">Introduccion</p>
+      <p>
+       <b> Los componentes electrónicos elementos básicos que forman los circuitos electrónicos(resistores, capacitores, inductores, etc.).
+        Cada uno tiene una función específica y sus propias características que determinan su comportamiento en un circuito.</b>
+      </p>
+    <!-- BOTONES -->
+    <button class="btn" onclick="showCard('resistores')">Resistores</button>
+    <button class="btn" onclick="showCard('condensadores')">Condensadores</button>
+    <button class="btn" onclick="showCard('inductores')">Inductores</button>
+    <button class="btn" onclick="showCard('diodos')">Diodos</button>
+    <button class="btn" onclick="showCard('transistores')">Transistores</button>
+    <button class="btn" onclick="showCard('biblio')">Bibliografía</button>
+
+    <!-- CONTENIDO -->
+
+    <div class="card" id="resistores">
+        <h2>🔻 Resistores</h2>
+        <p>Los resistores son componentes que limitan el flujo de corriente en un circuito. Su unidad es el ohmio (Ω) y se identifican por un código de colores.</p>
+        <img src="codigo de colores.png" width="450"><br>
+        <b>Formula:</b>
+        <p>R=V/I</p><br>
+        <b>características</b><br>
+        <ul>
+            <li>Se mide en ohmio (Ω)</li>
+            <li>Limita el paso de corriente</li>
+            <li>Tiene potencia nominal</li>
+            <li>Su valor varia con temperatura</li>
+        </ul>
+        <b>Funciones basicas</b><br>
+        <ul> 
+        <li>Consume corriente electrica</li>
+        <li>Transforma energia en calor</li>
+        <li>Regula el flujo de corriente</li>
+    </ul>
+    </div>
+
+    <div class="card" id="condensadores">
+        <h2>🔸 Condensadores</h2>
+        <p>Los condensadores almacenan carga eléctrica temporalmente. Su unidad es el faradio (F) y se usan en filtrado y estabilización.</p>
+        <b>elementos</b>
+        <ul>
+            <li>Placa conductora</li>
+            <li>Dioelectrico</li>
+            <li>Terminales</li>
+        </ul>
+        <b>Caracteristicas</b>
+        <ul>
+            <li>Almacena energia en forma de campo electrico</li>
+            <li>Tension maxima que no debe superarse</li>
+            <li>Tiene versione polarizadas</li>
+            <li>se clasifica en electroliticos, ceramicos, poliester y tantalio</li>
+        </ul>
+        <b>Funcionamiento</b>
+       <ul>
+        <li><b>Almacenamiento:</b> Cuando se aplica un voltaje entre las placas, se acumula carga eléctrica en cada una, creando un campo eléctrico entre ellas.</li>
+       <li><b>Liberación:</b> Esta energía almacenada puede liberarse cuando sea necesario.</li>
+       <li><b>Diferencia con baterías:</b> almacenan energía, los condensadores lo hacen más rápido que las baterías, aunque generalmente almacenan menos energía total.</li>
+     </ul>
+     <b>Tipos</b>
+     <ul>
+        <li>Electroliticos</li>
+        <li>Tantalio</li>
+        <li>Ceramica</li>
+        <li>Pelicula</li>
+        <li>Mica</li>
+     </ul>
+    </div>
+
+    <div class="card" id="inductores">
+        <h2>🌀 Inductores</h2>
+        <p>Los inductores almacenan energía en forma de campo magnético. Se usan en filtros, fuentes y osciladores.</p>
+        <b>Caracteristicas</b>
+        <ul>
+            <li>Su unidad es el hennrio (H)</li>
+            <li>Almacena energia en forma de campo electrico</li>
+            <li>Se basa en bobinas de alambre</li>
+            <li>Reactancia aumenta con frecuencia</li>
+        </ul>
+        <b>Inductancia</b>
+        <p>Describe su capacidad para almacenar energia en campos magneticos e impedir variaciones de ccorriente. Una inductancia más alta significa que el inductor es más capaz de oponerse al flujo de corriente</p>
+        <b>Funcion</b>
+        <p>Resiste el flujo de corriente formando un campo magnético cada vez que una corriente eléctrica pasa a través de la bobina del inductor, y este campo puede capturar energía.</p>
+    </div>
+
+    <div class="card" id="diodos">
+        <h2>➡️ Diodos</h2>
+        <p>Los diodos permiten el paso de corriente en un solo sentido. Se utilizan en rectificadores, protección y señales.</p>
+        <b>¿Como funciona?</b>
+        <p>Cuando un diodo permite un flujo de corriente tiene polarización directa, mientras que cuando actúa como aislante y no permite que fluya la corriente tiene polarización inversa.
+        Es importante remarcar que la flecha del símbolo del dispositivo apunta en sentido opuesto al del flujo de electrones.</p>
+        <ul>
+            <li>Funciona como interruptor</li>
+            <li>Material semiconductor</li>
+            <li>Componente unidireccional</li>
+            <li>Polaridad: anodo(positivo)catodo(negativo)</li>
+        </ul>
+        <ul>
+            <li>Paso de corriente en un solo sentido</li>
+            <li>Maneja diferentes corrientes y voltajes</li>
+            <b>Caida de voltaje tipica</b>
+            <li>0.7v(diodos de cilicio)</li>
+            <li>0.3v (germanio)</li>
+            <li>1.8-3.3 (LEDs)</li>
+        </ul>
+    </div>
+
+    <div class="card" id="transistores">
+        <h2>⚡ Transistores</h2>
+        <p>Los transistores funcionan como interruptores o amplificadores. Son la base de toda electrónica moderna.</p>
+        <b>Partes fundamentales</b>
+        <ul>
+            <li>base</li>
+            <li>colector</li>
+            <li>emisor</li>
+        </ul>
+        <b>¿Como opera?</b>
+        <ul>
+            <li>Corte: no deja pasar corriente</li>
+            <li>Activa: solo pasa cantidad proporcional</li>
+            <li>Saturacion: deja pasar corriente maxima</li>
+        </ul>
+        <b>Tipos</b>
+        <ul>
+            <li>contacto puntual</li>
+            <li>union bipolar</li>
+            <li>efecto de campo</li>
+            <li>fototransistores</li>
+        </ul>
+    </div>
+
+    <div class="card" id="biblio">
+        <h2>📚 Bibliografía</h2>
+        <a href="https://portalacademico.cch.unam.mx/cibernetica1/implementacion-de-circuitos-logicos/resistencias">Resistor</a>
+        <a href="https://concepto.de/transistor/">Transistor</a>
+        <a href="https://www.redeweb.com/actualidad/capacitor-o-condensador-electrico/#:~:text=%C2%BFQu%C3%A9%20es%20un%20capacitor?,esenciales%20para%20muchos%20circuitos%20electr%C3%B3nicos.">Condensador</a>
+        <a href="https://es.wikipedia.org/wiki/Diodo">Diodo</a>
+        <a href="https://dadaoenergy.com/es/blog/inductor/">Inductor</a>
+    </div>
+
+</div>
+
+<script>
+function showCard(id) {
+    document.querySelectorAll('.card').forEach(c => c.style.display = "none");
+    document.getElementById(id).style.display = "block";
+    window.scrollTo({ top: 0, behavior: "smooth" });
+}
+</script>
+
+</body>
+</html>
+    
